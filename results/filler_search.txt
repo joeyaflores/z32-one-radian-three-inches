@@ -1,0 +1,26 @@
+Core: ONERADIANANDTHREEINCHES (23 letters)
+9-letter alphabetic words in wordfreq's top 50,000: 5288
+
+Words that fit before the core (11):
+   estimated  rank  2,388  -> ESTIMATED ONERADIANANDTHREEINCHES
+   estimates  rank  4,300  -> ESTIMATES ONERADIANANDTHREEINCHES
+   escalated  rank 16,226  -> ESCALATED ONERADIANANDTHREEINCHES
+   escalator  rank 28,195  -> ESCALATOR ONERADIANANDTHREEINCHES
+   esophagus  rank 32,381  -> ESOPHAGUS ONERADIANANDTHREEINCHES
+   escalates  rank 37,913  -> ESCALATES ONERADIANANDTHREEINCHES
+   esmeralda  rank 38,390  -> ESMERALDA ONERADIANANDTHREEINCHES
+   estimator  rank 38,829  -> ESTIMATOR ONERADIANANDTHREEINCHES
+   esperanza  rank 44,188  -> ESPERANZA ONERADIANANDTHREEINCHES
+   escapades  rank 45,910  -> ESCAPADES ONERADIANANDTHREEINCHES
+   esperanto  rank 45,912  -> ESPERANTO ONERADIANANDTHREEINCHES
+Words that fit after the core (0):
+
+Why every fit starts with ES (word first, 1-based positions):
+  symbol 'C': pos 1 <-> pos 26. Pos 26 is core letter 'E', so letter 1 of the word must be 'E'.
+  symbol '9': pos 2 <-> pos 32. Pos 32 is core letter 'S', so letter 2 of the word must be 'S'.
+  symbol 'O': pos 6 <-> pos 14. Pos 14 is core letter 'A', so letter 6 of the word must be 'A'.
+  Pos 26 is the second E of THREE. Pos 32 is the final S of INCHES.
+  Pos 14 is the first A of RADIAN. That forces the pattern ES???A???.
+A word after the core can never fit, because positions 6 and 14 would be D and H.
+
+11 words fit before the core and 0 after. ESTIMATED is the one that reads as natural English.

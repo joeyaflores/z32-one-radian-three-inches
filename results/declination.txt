@@ -1,0 +1,7 @@
+IGRF model file: IGRF14.shc
+Location: lat 37.8816, lon -121.9142, h 1.173 km
+  1968-12-20 (Lake Herman Rd attack)         declination  16.92 deg E
+  1969-11-09 (crosshair letter)              declination  16.90 deg E
+  1970-06-26 (Mt. Diablo map / Z32 letter)   declination  16.88 deg E
+
+Declination at the summit is 16.88 to 16.92 deg E on all three dates. The other scripts use 16.88 deg E.

@@ -1,0 +1,48 @@
+Z13 cipher: AENz0K0M0[NAM
+Symbols shared with Z32 and the candidate's letters: A->D, E->I, z->C, M->O, [->E
+Z13 repeated symbols (1-based): {'A': [1, 12], 'N': [3, 11], '0': [5, 7, 9], 'M': [8, 13]}
+Frame: DI?C???O?E?DO
+
+(a) Phrases of 1-3 common words that fit the frame and Z13's repeats
+  vocabulary top 10,000: 0 phrase(s)
+  vocabulary top 30,000: 0 phrase(s)
+
+(b) Partial subsets: 26 subsets x (candidate + 300 random keys), vocabulary top 10,000
+    subset   frame             real count  median random  P(rand>=real)
+    AE       DI?????????D?             29              5          0.282
+    Az       D??C???????D?              3             12          0.694
+    AM       D??????O???DO              1              3          0.638
+    A[       D????????E?D?             31              9          0.239
+    Ez       ?I?C?????????             76             10          0.030
+    EM       ?I?????O????O             10              8          0.458
+    E[       ?I???????E???             48             13          0.113
+    zM       ???C???O????O              0              7          1.000
+    z[       ???C?????E???             13             13          0.505
+    M[       ???????O?E??O              9              5          0.415
+    AEz      DI?C???????D?              0              0          1.000
+    AEM      DI?????O???DO              0              0          1.000
+    AE[      DI???????E?D?              4              0          0.106
+    AzM      D??C???O???DO              0              0          1.000
+    Az[      D??C?????E?D?              0              0          1.000
+    AM[      D??????O?E?DO              0              0          1.000
+    EzM      ?I?C???O????O              0              0          1.000
+    Ez[      ?I?C?????E???              3              0          0.130
+    EM[      ?I?????O?E??O              0              0          1.000
+    zM[      ???C???O?E??O              0              0          1.000
+    AEzM     DI?C???O???DO              0              0          1.000
+    AEz[     DI?C?????E?D?              0              0          1.000
+    AEM[     DI?????O?E?DO              0              0          1.000
+    AzM[     D??C???O?E?DO              0              0          1.000
+    EzM[     ?I?C???O?E??O              0              0          1.000
+    AEzM[    DI?C???O?E?DO              0              0          1.000
+    subsets with P <= 0.05: 1 of 26 (about 1.3 expected by chance). Median P = 1.00
+
+(c) Trigram test
+  Free Z13 symbols, every letter tried: ['N', '0', 'K'] (17,576 fills). Trigram model from wordfreq's top 50,000, frequency-weighted, with word-boundary trigrams
+  Candidate key: best fill DINCTSTOTENDO  score -32.30
+  Rank against 499 random keys (1 = most English-like): 143 / 500
+  Rank against the 120 orderings of the same letters DICOE: 42 / 120
+
+The Z32 key does not read Z13. No phrase fits, and the subset and trigram results
+sit at chance level. Z13 most likely uses a separate key, so this result neither
+supports nor undermines the Z32 reading.

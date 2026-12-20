@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or discuss this work, please cite it as below."
+title: "Zodiac Z32 Plaintext Candidate: One Radian, Three Inches"
+type: software
+authors:
+  - given-names: Joey
+license: MIT
+abstract: >-
+  ESTIMATED ONE RADIAN AND THREE INCHES is a plaintext candidate for the Zodiac
+  Killer's Z32 cipher. It fits the cipher's three repeated symbols. Read from
+  Mt. Diablo, it lands 0.43 mi from the Lake Herman Road turnout. The scripts
+  reproduce every number in the write-up.
+keywords:
+  - Zodiac Killer
+  - Z32
+  - cryptanalysis
+  - homophonic cipher

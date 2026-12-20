@@ -1,0 +1,16 @@
+Origin: Mt. Diablo summit (37.8816, -121.9142)
+Declination: 16.88 deg E. Scale: 1 in = 6.4 mi
+Geodesics on the WGS-84 ellipsoid (Vincenty inverse)
+
+site                                      dist mi  true brg  mag brg  CCW deg  CCW rad  map in
+----------------------------------------------------------------------------------------------
+Lake Herman Rd turnout                      19.50    318.67   301.79    58.21    1.016    3.05
+Blue Rock Springs                           23.44    316.05   299.17    60.83    1.062    3.66
+Lake Berryessa                              51.64    340.28   323.40    36.60    0.639    8.07
+Presidio Heights (Washington & Cherry)      30.36    258.08   241.20   118.80    2.073    4.74
+Ingleside police station (approx)           31.06    249.77   232.89   127.11    2.218    4.85
+
+Lake Herman Rd turnout: 1.016 rad counterclockwise from magnetic north, 3.047 in  (the reading says 1 rad, 3 in)
+The point 1 rad counterclockwise and 3 in x 6.4 mi out is 0.43 mi from the turnout. This uses real-world distances, not a measurement on the mailed map.
+
+The turnout is 1.016 radians and 3.05 map inches from the summit, and the reading lands 0.43 mi from it.

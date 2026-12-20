@@ -1,0 +1,65 @@
+Z32 cipher  : C9J|#Ok[AMf8?ORTGX6FDVj%HCELzPW9 (32 symbols)
+Candidate   : ESTIMATEDONERADIANANDTHREEINCHES (32 letters)
+Reading     : ESTIMATED ONE RADIAN AND THREE INCHES
+
+Repeated symbols in Z32 (1-based positions) and the candidate's letters there:
+  'C' at [1, 26] -> ['E', 'E']  match
+  '9' at [2, 32] -> ['S', 'S']  match
+  'O' at [6, 14] -> ['A', 'A']  match
+Fits all repeats: yes
+
+Position, symbol and letter:
+   1  C  E
+   2  9  S
+   3  J  T
+   4  |  I
+   5  #  M
+   6  O  A
+   7  k  T
+   8  [  E
+   9  A  D
+  10  M  O
+  11  f  N
+  12  8  E
+  13  ?  R
+  14  O  A
+  15  R  D
+  16  T  I
+  17  G  A
+  18  X  N
+  19  6  A
+  20  F  N
+  21  D  D
+  22  V  T
+  23  j  H
+  24  %  R
+  25  H  E
+  26  C  E
+  27  E  I
+  28  L  N
+  29  z  C
+  30  P  H
+  31  W  E
+  32  9  S
+
+Distinct symbols: 29  ->  plaintext letters used: 12
+Symbols needed per letter, against Zodiac's Z408 key:
+  A: 3 symbol(s) 'OG6'      Z408 had 6
+  C: 1 symbol(s) 'z'        Z408 had 1
+  D: 3 symbol(s) 'ARD'      Z408 had 2  (more than Z408)
+  E: 5 symbol(s) 'C[8HW'    Z408 had 7
+  H: 2 symbol(s) 'jP'       Z408 had 2
+  I: 3 symbol(s) '|TE'      Z408 had 5
+  M: 1 symbol(s) '#'        Z408 had 1
+  N: 4 symbol(s) 'fXFL'     Z408 had 4
+  O: 1 symbol(s) 'M'        Z408 had 5
+  R: 2 symbol(s) '?%'       Z408 had 3
+  S: 1 symbol(s) '9'        Z408 had 6
+  T: 3 symbol(s) 'JkV'      Z408 had 6
+
+Chance that a random string fits Z32's repeats, treating positions as independent:
+  With English letter frequencies, P(two positions match) = 0.0647
+  P(all 3 repeat constraints) = 2.710e-04  ~ 1 in 3,691
+  With uniform letters: 1 in 17,576
+
+All 3 repeats are satisfied, with 29 symbols for 12 letters. Letters needing more symbols than in Z408: D.

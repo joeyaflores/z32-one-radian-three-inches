@@ -1,0 +1,28 @@
+The drawn vertical axis leans 1.98 deg clockwise of image-up.
+
+X   raw CCW from image-up  CCW from drawn axis
+A                    24.1                 26.0   (+/-1 px: 23.8-28.4)
+B                    57.0                 59.0   (+/-1 px: 56.4-61.5)
+C                    90.9                 92.9   (+/-1 px: 91.1-94.7)
+D                   119.5                121.5   (+/-1 px: 119.4-123.6)
+E                   177.2                179.1   (+/-1 px: 177.4-180.8)
+
+Site directions, counterclockwise from magnetic north (16.88 deg E):
+  Lake Herman Rd turnout                     58.2 deg  (19.5 mi)
+  Blue Rock Springs                          60.8 deg  (23.4 mi)
+  Lake Berryessa                             36.6 deg  (51.6 mi)
+  Presidio Heights (Washington & Cherry)    118.8 deg  (30.4 mi)
+
+Nearest X for each site, with the drawn axis taken as magnetic north:
+  Lake Herman Rd turnout                   X B at   59.0  (diff +0.8 deg)
+  Blue Rock Springs                        X B at   59.0  (diff -1.8 deg)
+  Lake Berryessa                           X A at   26.0  (diff -10.6 deg)
+  Presidio Heights (Washington & Cherry)   X D at  121.5  (diff +2.7 deg)
+
+Gap between two marks, which does not depend on how the crosshair is turned:
+  X B to X D on the drawing                : 62.5 deg
+  Lake Herman Rd to Presidio Heights       : 60.6 deg
+  Difference                               : +1.9 deg
+Blue Rock Springs lies ~3 deg from Lake Herman Rd, so X B covers both Vallejo attacks.
+
+X B is 0.8 deg from Lake Herman Rd and X D is 2.7 deg from Presidio Heights, with nothing fitted. The gap between them matches the real gap within 1.9 deg.
